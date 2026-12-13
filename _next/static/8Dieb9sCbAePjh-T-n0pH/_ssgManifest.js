@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fcategorias\u002F[categoryId]","\u002Frevisao\u002F[issueId]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()

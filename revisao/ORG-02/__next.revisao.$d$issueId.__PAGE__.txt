@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/standverse-audit-center/_next/static/chunks/1z9221sfhh-tu.js"
+3:"/standverse-audit-center/_next/static/chunks/2wc7lel8ybglh.js"
+4:I[8355,["$2","$3"],"AuditProvider"]
+5:I[45678,["$2","$3"],"Navbar"]
+6:I[39756,["$2","$3"],"default"]
+7:I[37457,["$2","$3"],"default"]
+10:"/standverse-audit-center/_next/static/chunks/1q4vwuj-5zas6.js"
+11:"IssueReviewClient"
+12:I[48607,["$2","$3","$10"],"$11"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/standverse-audit-center/_next/static/chunks/1anbubnl1e5b8.css","style"]
+9:X
+c:X
+c:C
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L12","ORG-02",{"issue":{"id":"ORG-02","category":"organizacao","title":"Canal especial `server-hub` fora de categoria","priority":"baixo","finding":"`server-hub` (`1580299075884945610`) é um canal do tipo `20` (Server Hub / Directory) posicionado fora de qualquer categoria, sem sobrescritas ou descrição.","evidence":"API retorna `type: 20`, `parent_id: None`, `position: 0`.","impact":"Canais tipo Directory/Hub têm comportamento especial nativo do Discord; alterá-lo ou excluí-lo sem checar o painel do Discord pode quebrar recursos de diretório.","recommendation":"Inspecionar a função ativa do `server-hub` nas configurações do servidor no Discord antes de mover, ocultar ou remover.","visualType":"channel-compare","visual":{"caption":"Posição do canal especial `server-hub` fora de categorias.","beforeTitle":"Detectado na API","afterTitle":"Ação segura","beforeItems":[{"label":"server-hub (type: 20)","detail":"Sem categoria · sem overwrites","tone":"warning"}],"afterItems":[{"label":"Validar no painel do Discord","detail":"Verificar se é Student Hub / Server Guide antes de mexer","tone":"ok"}]},"question":"Como deseja proceder com o canal `server-hub`?","options":["Verificar função no Discord antes de qualquer alteração","Manter como está","Remover se for canal residual não utilizado"]}}]],[["$","script","script-0",{"src":"/standverse-audit-center/_next/static/chunks/1q4vwuj-5zas6.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$9"}}]]
+d:[["children",{"s":{"n":"issueId","t":"d","k":"ORG-02","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@e","v":"$c","s":"$9"},"c":"$Qf"}]]
+a:[["children",{"s":"revisao","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/standverse-audit-center/_next/static/chunks/1anbubnl1e5b8.css","precedence":"next"}],["$","script","script-0",{"src":"/standverse-audit-center/_next/static/chunks/1z9221sfhh-tu.js","async":true}],["$","script","script-1",{"src":"/standverse-audit-center/_next/static/chunks/2wc7lel8ybglh.js","async":true}]],["$","html",null,{"lang":"pt-BR","className":"T19VSG_variable _8Li5zG_variable h-full antialiased","children":["$","body",null,{"className":"min-h-full bg-[#09090b] text-zinc-50 flex flex-col","children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","main",null,{"className":"mx-auto w-full max-w-5xl flex-1 px-4 py-6 sm:py-8","children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Standverse Audit Center"}],["$","meta","1",{"name":"description","content":"Central interativa de auditoria, revisão visual e aprovação de melhorias do servidor Discord Standverse | Bot."}],["$","link","2",{"rel":"icon","href":"/standverse-audit-center/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$9"}},"u":"$@1d","b":"8Dieb9sCbAePjh-T-n0pH"}
+15:null
+9:300
+1d:true
+9:C
+e:"$undefined"
+b:"$undefined"
+8:"$undefined"
+1c:"$undefined"
+16:"$undefined"

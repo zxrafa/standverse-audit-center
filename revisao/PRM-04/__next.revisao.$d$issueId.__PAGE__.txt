@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/standverse-audit-center/_next/static/chunks/1z9221sfhh-tu.js"
+3:"/standverse-audit-center/_next/static/chunks/2wc7lel8ybglh.js"
+4:I[8355,["$2","$3"],"AuditProvider"]
+5:I[45678,["$2","$3"],"Navbar"]
+6:I[39756,["$2","$3"],"default"]
+7:I[37457,["$2","$3"],"default"]
+10:"/standverse-audit-center/_next/static/chunks/1q4vwuj-5zas6.js"
+11:"IssueReviewClient"
+12:I[48607,["$2","$3","$10"],"$11"]
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/standverse-audit-center/_next/static/chunks/1anbubnl1e5b8.css","style"]
+9:X
+c:X
+c:C
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L12","PRM-04",{"issue":{"id":"PRM-04","category":"permissoes","title":"Nível MFA (`0`), nível de verificação (`1`) e revisão de segurança da comunidade","priority":"alto","finding":"O servidor está configurado com `mfa_level: 0` (autenticação em dois fatores não exigida para ações administrativas), `verification_level: 1` (apenas e-mail verificado) e `explicit_content_filter: 2` (verificação de mídia para todos os membros).","evidence":"API `guild`: `mfa_level: 0`, `verification_level: 1`, `explicit_content_filter: 2`, `default_message_notifications: 1` (apenas menções).","verificationNote":"Ativar `mfa_level: 1` impede que moderadores/admins sem 2FA na conta Discord executem ações administrativas (kick, ban, gerenciar cargos/canais). Confirmar antes se toda a staff possui 2FA ativo.","impact":"Combinado com vários cargos e bots com permissão `ADMINISTRATOR`, `mfa_level: 0` aumenta o risco de comprometimento do servidor caso alguma conta de staff seja invadida.","recommendation":"Manter `explicit_content_filter: 2`, solicitar que a equipe ative 2FA para habilitar `mfa_level: 1` e avaliar `verification_level: 2` (5 minutos no servidor) se houver entrada de alts/raids.","visualType":"permission-matrix","visual":{"caption":"Painel de parâmetros nativos de segurança do servidor na API.","beforeTitle":"Configuração atual","afterTitle":"Endurecimento recomendado","beforeItems":[{"label":"mfa_level: 0","detail":"2FA não exigido para equipe com poderes altos","tone":"danger"},{"label":"verification_level: 1","detail":"Apenas e-mail verificado","tone":"warning"},{"label":"explicit_content_filter: 2","detail":"Filtro de mídia ativo para todos","tone":"ok"}],"afterItems":[{"label":"Habilitar mfa_level: 1","detail":"Após confirmar 2FA ativo em toda a staff","tone":"ok"},{"label":"Avaliar verification_level: 2","detail":"Proteção adicional contra contas recém-criadas","tone":"ok"}]},"question":"Qual nível de proteção de conta e moderação deseja adotar?","options":["Ativar exigência de 2FA para moderação (após avisar staff) + revisar verificação","Aumentar apenas verification_level para 2 (Médio)","Manter mfa_level 0 e verification_level 1 por enquanto"]}}]],["$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$9"}}]]
+d:[["children",{"s":{"n":"issueId","t":"d","k":"PRM-04","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@e","v":"$c","s":"$9"},"c":"$Qf"}]]
+a:[["children",{"s":"revisao","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/standverse-audit-center/_next/static/chunks/1anbubnl1e5b8.css","precedence":"next"}],["$","script","script-0",{"src":"/standverse-audit-center/_next/static/chunks/1z9221sfhh-tu.js","async":true}],["$","script","script-1",{"src":"/standverse-audit-center/_next/static/chunks/2wc7lel8ybglh.js","async":true}]],["$","html",null,{"lang":"pt-BR","className":"T19VSG_variable _8Li5zG_variable h-full antialiased","children":["$","body",null,{"className":"min-h-full bg-[#09090b] text-zinc-50 flex flex-col","children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","main",null,{"className":"mx-auto w-full max-w-5xl flex-1 px-4 py-6 sm:py-8","children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Standverse Audit Center"}],["$","meta","1",{"name":"description","content":"Central interativa de auditoria, revisão visual e aprovação de melhorias do servidor Discord Standverse | Bot."}],["$","link","2",{"rel":"icon","href":"/standverse-audit-center/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$9"}},"u":"$@1d","b":"8Dieb9sCbAePjh-T-n0pH"}
+1e:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","script","script-0",{"src":"/standverse-audit-center/_next/static/chunks/1q4vwuj-5zas6.js","async":true}]
+14:["$","$L1e",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+9:300
+1f:null
+1d:true
+9:C
+e:"$undefined"
+b:"$undefined"
+8:"$undefined"
+1c:"$undefined"
+15:"$undefined"

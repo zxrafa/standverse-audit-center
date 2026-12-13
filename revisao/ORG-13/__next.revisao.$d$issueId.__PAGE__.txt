@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/standverse-audit-center/_next/static/chunks/1z9221sfhh-tu.js"
+3:"/standverse-audit-center/_next/static/chunks/2wc7lel8ybglh.js"
+4:I[8355,["$2","$3"],"AuditProvider"]
+5:I[45678,["$2","$3"],"Navbar"]
+6:I[39756,["$2","$3"],"default"]
+7:I[37457,["$2","$3"],"default"]
+10:"/standverse-audit-center/_next/static/chunks/1q4vwuj-5zas6.js"
+11:"IssueReviewClient"
+12:I[48607,["$2","$3","$10"],"$11"]
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/standverse-audit-center/_next/static/chunks/1anbubnl1e5b8.css","style"]
+9:X
+c:X
+c:C
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L12","ORG-13",{"issue":{"id":"ORG-13","category":"organizacao","title":"Categoria `bizarre | bot`: `updates`, `codes` (vazio), `bug-report` (vazio) e `admin-events` (visível ao público)","priority":"alto","finding":"A categoria `bizarre | bot` contém 4 canais: `『📅』updates` (2 msgs), `『👨‍💻』codes` (0 msgs), `『⚠️』bug-report` (0 msgs) e `『✨』admin-events` (2 msgs, nome administrativo mas visível para `@everyone`, apenas `DENY SEND_MESSAGES`).","evidence":"`codes`: 0 mensagens; `bug-report`: 0 mensagens e sem tópico; `admin-events`: overwrite `@everyone DENY=[SEND_MESSAGES]` (sem `DENY VIEW_CHANNEL`), contendo aviso público de doação de 70 diamantes.","impact":"Usuários entram em `#codes` e `#bug-report` e encontram canais vazios sem instrução; `#admin-events` tem nome de staff mas funciona como anúncio público de eventos/drops do bot, confundindo finalidade.","recommendation":"Fixar instruções claras em `codes` e `bug-report`; renomear `admin-events` (ex.: `bot-events` / `drops`) ou restringir se for administrativo; esclarecer a diferença entre `updates` e `bizarre-news`.","visualType":"channel-compare","visual":{"caption":"Diagnóstico individual dos 4 canais em `bizarre | bot`.","beforeTitle":"Situação atual","afterTitle":"Proposta","beforeItems":[{"label":"『📅』updates (2 msgs)","detail":"Sobrepõe avisos de update com bizarre-news","tone":"warning"},{"label":"『👨‍💻』codes (0 msgs)","detail":"Totalmente vazio","tone":"danger"},{"label":"『⚠️』bug-report (0 msgs)","detail":"Vazio e sem modelo de relato","tone":"danger"},{"label":"『✨』admin-events (2 msgs)","detail":"Nome 'admin', mas público e usado p/ drops","tone":"warning"}],"afterItems":[{"label":"『📅』updates","detail":"Canal exclusivo de changelog do bot","tone":"ok"},{"label":"『👨‍💻』codes","detail":"Fixar mensagem explicando /code e códigos ativos","tone":"ok"},{"label":"『⚠️』bug-report","detail":"Fixar modelo de bug report (ou usar fórum)","tone":"ok"},{"label":"『✨』admin-events","detail":"Renomear para 'drops-e-eventos' ou privar p/ equipe","tone":"ok"}]},"question":"Como deseja padronizar `admin-events`, `codes`, `bug-report` e `updates`?","options":["Renomear admin-events para público + preencher guias em codes e bug-report","Tornar admin-events privado para Staff + preencher guias em codes e bug-report","Revisar cada canal separadamente depois"]}}]],["$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$9"}}]]
+d:[["children",{"s":{"n":"issueId","t":"d","k":"ORG-13","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@e","v":"$c","s":"$9"},"c":"$Qf"}]]
+a:[["children",{"s":"revisao","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/standverse-audit-center/_next/static/chunks/1anbubnl1e5b8.css","precedence":"next"}],["$","script","script-0",{"src":"/standverse-audit-center/_next/static/chunks/1z9221sfhh-tu.js","async":true}],["$","script","script-1",{"src":"/standverse-audit-center/_next/static/chunks/2wc7lel8ybglh.js","async":true}]],["$","html",null,{"lang":"pt-BR","className":"T19VSG_variable _8Li5zG_variable h-full antialiased","children":["$","body",null,{"className":"min-h-full bg-[#09090b] text-zinc-50 flex flex-col","children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","main",null,{"className":"mx-auto w-full max-w-5xl flex-1 px-4 py-6 sm:py-8","children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Standverse Audit Center"}],["$","meta","1",{"name":"description","content":"Central interativa de auditoria, revisão visual e aprovação de melhorias do servidor Discord Standverse | Bot."}],["$","link","2",{"rel":"icon","href":"/standverse-audit-center/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$9"}},"u":"$@1d","b":"8Dieb9sCbAePjh-T-n0pH"}
+1e:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","script","script-0",{"src":"/standverse-audit-center/_next/static/chunks/1q4vwuj-5zas6.js","async":true}]
+14:["$","$L1e",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+9:300
+1f:null
+1d:true
+9:C
+e:"$undefined"
+b:"$undefined"
+8:"$undefined"
+1c:"$undefined"
+15:"$undefined"

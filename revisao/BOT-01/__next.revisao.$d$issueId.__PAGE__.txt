@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/standverse-audit-center/_next/static/chunks/1z9221sfhh-tu.js"
+3:"/standverse-audit-center/_next/static/chunks/2wc7lel8ybglh.js"
+4:I[8355,["$2","$3"],"AuditProvider"]
+5:I[45678,["$2","$3"],"Navbar"]
+6:I[39756,["$2","$3"],"default"]
+7:I[37457,["$2","$3"],"default"]
+10:"/standverse-audit-center/_next/static/chunks/1q4vwuj-5zas6.js"
+11:"IssueReviewClient"
+12:I[48607,["$2","$3","$10"],"$11"]
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/standverse-audit-center/_next/static/chunks/1anbubnl1e5b8.css","style"]
+9:X
+c:X
+c:C
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L12","BOT-01",{"issue":{"id":"BOT-01","category":"bots","title":"12 bots, 13 integrações, sobreposição de utilitários e vínculo `Zephyr` / `RafaDEV`","priority":"alto","finding":"O servidor possui 12 contas de bot presentes e 13 integrações habilitadas (`ProBot ✨`, `GiveawayBot`, `Loritta`, `DISBOARD.org`, `Jockie Music` x3, `Sapphire`, `Ticket King`, `GS Defender`, `Zephyr` via integração `RafaDEV`, `Standverse` e a integração `Memo` sem conta de bot correspondente na lista de membros). Há sobreposição entre `Loritta`, `Sapphire`, `ProBot ✨` e `GS Defender` (moderação/boas-vindas/XP/logs) e vários possuem `ADMINISTRATOR`.","evidence":"API `/members` (12 bots) vs `/integrations` (13 integrações: `RafaDEV` aponta para `app_id: 1079030991605202977`, mesmo ID do bot `Zephyr`; `Memo` aparece apenas em `/integrations` com `app_id: 1578981765102698539`).","verificationNote":"Validar no Discord se `Zephyr`/`RafaDEV` é temporário (de desenvolvimento/auditoria) e se `Memo`, `ProBot ✨` e `GS Defender` possuem alguma função ativa antes de remover qualquer integração.","impact":"Múltiplos bots administrativos sobrepostos aumentam a superfície de risco, geram notificações duplicadas (ex.: Loritta postando alerta de msgs deletadas no `bizarre-news`) e dificultam a manutenção.","recommendation":"Inventariar a função exata de cada um dos 12 bots + `Memo`, remover bots inativos ou redundantes após checagem e manter `Zephyr`/`RafaDEV` apenas se houver uso contínuo.","visualType":"bot-map","visual":{"caption":"Mapa completo dos 12 bots e 13 integrações detectadas no servidor.","groups":[{"title":"Jogo & Comunidade","items":[{"label":"Standverse (1579278486562930701)","detail":"Bot oficial do jogo · Admin","tone":"ok"},{"label":"Ticket King & GiveawayBot","detail":"Suporte por tickets / Sorteios","tone":"ok"},{"label":"DISBOARD.org","detail":"Divulgação pública (sem Admin)","tone":"ok"}]},{"title":"Moderação / Gestão (sobrepostos)","items":[{"label":"Sapphire · Loritta · ProBot ✨ · GS Defender","detail":"Todos possuem ADMINISTRATOR via cargo ou General government bots","tone":"warning"},{"label":"Loritta (alerta no chat)","detail":"Postou avisos de mensagens deletadas em bizarre-news e bizarre-voting","tone":"warning"}]},{"title":"Música, Desenvolvimento & Extra","items":[{"label":"Jockie Music / (1) / (2)","detail":"3 instâncias, todas com ADMINISTRATOR","tone":"danger"},{"label":"Zephyr (RafaDEV) & Memo","detail":"Zephyr/RafaDEV (Admin) | Memo listado só em /integrations","tone":"warning"}]}]},"question":"Qual estratégia deseja adotar para os bots e integrações?","options":["Auditar uso real e manter só 1-2 bots de gestão + Standverse/Ticket/Giveaway/DISBOARD","Manter todos os bots ativos, apenas revisando permissões de música e ProBot/GS","Revisar Zephyr/RafaDEV e Memo antes de qualquer alteração"]}}]],["$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$9"}}]]
+d:[["children",{"s":{"n":"issueId","t":"d","k":"BOT-01","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@e","v":"$c","s":"$9"},"c":"$Qf"}]]
+a:[["children",{"s":"revisao","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/standverse-audit-center/_next/static/chunks/1anbubnl1e5b8.css","precedence":"next"}],["$","script","script-0",{"src":"/standverse-audit-center/_next/static/chunks/1z9221sfhh-tu.js","async":true}],["$","script","script-1",{"src":"/standverse-audit-center/_next/static/chunks/2wc7lel8ybglh.js","async":true}]],["$","html",null,{"lang":"pt-BR","className":"T19VSG_variable _8Li5zG_variable h-full antialiased","children":["$","body",null,{"className":"min-h-full bg-[#09090b] text-zinc-50 flex flex-col","children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","main",null,{"className":"mx-auto w-full max-w-5xl flex-1 px-4 py-6 sm:py-8","children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Standverse Audit Center"}],["$","meta","1",{"name":"description","content":"Central interativa de auditoria, revisão visual e aprovação de melhorias do servidor Discord Standverse | Bot."}],["$","link","2",{"rel":"icon","href":"/standverse-audit-center/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$9"}},"u":"$@1d","b":"8Dieb9sCbAePjh-T-n0pH"}
+1e:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","script","script-0",{"src":"/standverse-audit-center/_next/static/chunks/1q4vwuj-5zas6.js","async":true}]
+14:["$","$L1e",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+9:300
+1f:null
+1d:true
+9:C
+e:"$undefined"
+b:"$undefined"
+8:"$undefined"
+1c:"$undefined"
+15:"$undefined"

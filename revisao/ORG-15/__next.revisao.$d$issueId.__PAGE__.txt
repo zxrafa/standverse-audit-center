@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:"/standverse-audit-center/_next/static/chunks/1z9221sfhh-tu.js"
+3:"/standverse-audit-center/_next/static/chunks/2wc7lel8ybglh.js"
+4:I[8355,["$2","$3"],"AuditProvider"]
+5:I[45678,["$2","$3"],"Navbar"]
+6:I[39756,["$2","$3"],"default"]
+7:I[37457,["$2","$3"],"default"]
+10:"/standverse-audit-center/_next/static/chunks/1q4vwuj-5zas6.js"
+11:"IssueReviewClient"
+12:I[48607,["$2","$3","$10"],"$11"]
+15:"ViewportBoundary"
+16:I[97367,["$2","$3"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"$Sreact.suspense"
+1a:I[27201,["$2","$3"],"IconMark"]
+:HL["/standverse-audit-center/_next/static/chunks/1anbubnl1e5b8.css","style"]
+9:X
+c:X
+c:C
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L12","ORG-15",{"issue":{"id":"ORG-15","category":"organizacao","title":"Canais de voz (`bizarre | call`) com nomenclatura e ordenação inconsistentes","priority":"baixo","finding":"Os 4 canais da categoria `bizarre | call` estão ordenados e escritos de forma irregular: `call 🎙️` (pos 0), `call 2 🎙️` (pos 1), `call 3 🎙️` (pos 2) e `call 1🎙️` (pos 3, sem espaço antes do emoji).","evidence":"API `channels` da categoria `1576748112523956324`: `['call 🎙️', 'call 2 🎙️', 'call 3 🎙️', 'call 1🎙️']`, todos `bitrate=64000`, `user_limit=0`.","impact":"Passa aparência de descuido visual imediato na barra lateral para qualquer visitante.","recommendation":"Padronizar nomes e ordem sequencial (ex.: `Call 1 🎙️`, `Call 2 🎙️`, `Call 3 🎙️`, `Call 4 🎙️` ou estilo uniforme com separador).","visualType":"channel-compare","visual":{"caption":"Ordenação e espaçamento atuais vs padrão limpo.","beforeTitle":"Ordem atual","afterTitle":"Ordem padronizada","beforeItems":[{"label":"pos 0: call 🎙️","detail":"Sem número","tone":"warning"},{"label":"pos 1: call 2 🎙️","detail":"Fora de ordem","tone":"neutral"},{"label":"pos 2: call 3 🎙️","detail":"Fora de ordem","tone":"neutral"},{"label":"pos 3: call 1🎙️","detail":"No fim da lista e sem espaço antes de 🎙️","tone":"danger"}],"afterItems":[{"label":"pos 0: 『🎙️』Call 1","detail":"Numerado e alinhado","tone":"ok"},{"label":"pos 1: 『🎙️』Call 2","detail":"Sequencial","tone":"ok"},{"label":"pos 2: 『🎙️』Call 3","detail":"Sequencial","tone":"ok"},{"label":"pos 3: 『🎙️』Call 4","detail":"Sequencial","tone":"ok"}]},"question":"Qual padrão deseja usar nos canais de voz?","options":["Padronizar como 'Call 1 🎙️' a 'Call 4 🎙️' em ordem","Usar padrão '『🎙️』call-1' a '『🎙️』call-4'","Reduzir para 2 calls + 1 call de música/AFK"]}}]],[["$","script","script-0",{"src":"/standverse-audit-center/_next/static/chunks/1q4vwuj-5zas6.js","async":true}]],"$L13"]}],"p":"$@14","v":null,"s":"$9"}}]]
+d:[["children",{"s":{"n":"issueId","t":"d","k":"ORG-15","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@e","v":"$c","s":"$9"},"c":"$Qf"}]]
+a:[["children",{"s":"revisao","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/standverse-audit-center/_next/static/chunks/1anbubnl1e5b8.css","precedence":"next"}],["$","script","script-0",{"src":"/standverse-audit-center/_next/static/chunks/1z9221sfhh-tu.js","async":true}],["$","script","script-1",{"src":"/standverse-audit-center/_next/static/chunks/2wc7lel8ybglh.js","async":true}]],["$","html",null,{"lang":"pt-BR","className":"T19VSG_variable _8Li5zG_variable h-full antialiased","children":["$","body",null,{"className":"min-h-full bg-[#09090b] text-zinc-50 flex flex-col","children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","main",null,{"className":"mx-auto w-full max-w-5xl flex-1 px-4 py-6 sm:py-8","children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Standverse Audit Center"}],["$","meta","1",{"name":"description","content":"Central interativa de auditoria, revisão visual e aprovação de melhorias do servidor Discord Standverse | Bot."}],["$","link","2",{"rel":"icon","href":"/standverse-audit-center/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L1a","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$9"}},"u":"$@1c","b":"8Dieb9sCbAePjh-T-n0pH"}
+1d:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","$L1d",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]
+9:300
+1e:null
+1c:true
+9:C
+e:"$undefined"
+b:"$undefined"
+8:"$undefined"
+1b:"$undefined"
+14:"$undefined"
