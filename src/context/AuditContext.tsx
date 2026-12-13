@@ -73,12 +73,10 @@ export function AuditProvider({ children }: { children: React.ReactNode }) {
   const [hydrated, setHydrated] = useState(false);
 
   useEffect(() => {
-    let active = true;
-    queueMicrotask(() => {
-      if (!active) return;
+    const timer = window.setTimeout(() => {
       setDecisions(readStoredDecisions());
       setHydrated(true);
-    });
+    }, 0);
 
     const onStorage = (e: StorageEvent) => {
       if (!e.key || e.key === STORAGE_KEY) {
@@ -87,7 +85,7 @@ export function AuditProvider({ children }: { children: React.ReactNode }) {
     };
     window.addEventListener("storage", onStorage);
     return () => {
-      active = false;
+      window.clearTimeout(timer);
       window.removeEventListener("storage", onStorage);
     };
   }, []);
